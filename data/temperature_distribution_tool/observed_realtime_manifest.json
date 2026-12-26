@@ -1,0 +1,308 @@
+{
+  "generator_version": 11,
+  "generated_at": "2026-12-26T23:31:45.165817+09:00",
+  "latest_time": "2026-12-26T23:20:00+09:00",
+  "source": "JMA AMeDAS latest_time.txt / data/map/{YYYYMMDDHHMM00}.json 10-minute observations",
+  "realtime_layers": {
+    "station_observations": {
+      "json": "observed_realtime_station_observations.json",
+      "csv": "observed_realtime_station_observations.csv",
+      "latest_time": "2026-12-26T23:20:00+09:00",
+      "station_count": 1284,
+      "elements": {
+        "temperature": {
+          "field": "temperature_c",
+          "unit": "degC",
+          "station_count": 915
+        },
+        "precipitation_1h": {
+          "field": "precipitation_1h_mm",
+          "unit": "mm",
+          "station_count": 1280
+        },
+        "wind_speed": {
+          "field": "wind_speed_ms",
+          "unit": "m/s",
+          "station_count": 914
+        },
+        "wind_direction": {
+          "field": "wind_direction_deg",
+          "unit": "degree",
+          "station_count": 914
+        }
+      },
+      "quality_fields": "JMA raw numeric quality codes"
+    },
+    "temperature_races": {
+      "json": "observed_daily_max_race.json",
+      "delivery_schema": 1,
+      "index_json": "observed_temperature_race_index_576365d9e6f54dde.json",
+      "index_sha256": "576365d9e6f54ddee7cbebf890ce4e71b8ebc1d6085629b1b2b58a5141f0f438",
+      "index_bytes": 3605,
+      "index_history": [
+        "observed_temperature_race_index_576365d9e6f54dde.json",
+        "observed_temperature_race_index_e87a13e4d7fe7294.json",
+        "observed_temperature_race_index_55452f7bd32a4d2a.json"
+      ],
+      "slice_count": 14,
+      "total_slice_bytes": 8958276,
+      "maximum_slice_bytes": 796809,
+      "stations_json": "observed_temperature_race_stations_4e1783b2bfa576bb.json",
+      "stations_bytes": 126019,
+      "dates": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "elements": [
+        "max",
+        "min"
+      ],
+      "latest_time": "2026-12-26T23:20:00+09:00",
+      "frame_interval_minutes": 10,
+      "top_n": 100,
+      "station_count": 915,
+      "method": "hybrid_10minute_running_extreme_plus_jma_published_daily_extreme",
+      "maximum_window": "00:00-23:50; current day through latest observation",
+      "minimum_window": "previous day 18:00-target day 09:00"
+    },
+    "daily_max_race": {
+      "json": "observed_daily_max_race.json",
+      "delivery_schema": 1,
+      "index_json": "observed_temperature_race_index_576365d9e6f54dde.json",
+      "index_history": [
+        "observed_temperature_race_index_576365d9e6f54dde.json",
+        "observed_temperature_race_index_e87a13e4d7fe7294.json",
+        "observed_temperature_race_index_55452f7bd32a4d2a.json"
+      ],
+      "dates": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "elements": [
+        "max",
+        "min"
+      ],
+      "latest_time": "2026-12-26T23:20:00+09:00",
+      "frame_interval_minutes": 10,
+      "top_n": 100,
+      "station_count": 915,
+      "method": "hybrid_10minute_running_extreme_plus_jma_published_daily_extreme"
+    }
+  },
+  "daily_distribution_source": "JMA MDRR all-station max/min tables, IDW interpolated to the display grid",
+  "days": 7,
+  "slots": [
+    {
+      "id": "20261220_min",
+      "label": "20日最低",
+      "element": "min",
+      "target_date": "2026-12-20",
+      "target_time": "2026-12-20",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261220_min_station_values.json",
+      "station_reference_count": 913,
+      "previous_comparison_date": "2026-12-19",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261220_max",
+      "label": "20日最高",
+      "element": "max",
+      "target_date": "2026-12-20",
+      "target_time": "2026-12-20",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261220_max_station_values.json",
+      "station_reference_count": 913,
+      "previous_comparison_date": "2026-12-19",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261221_min",
+      "label": "21日最低",
+      "element": "min",
+      "target_date": "2026-12-21",
+      "target_time": "2026-12-21",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261221_min_station_values.json",
+      "station_reference_count": 912,
+      "previous_comparison_date": "2026-12-20",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261221_max",
+      "label": "21日最高",
+      "element": "max",
+      "target_date": "2026-12-21",
+      "target_time": "2026-12-21",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261221_max_station_values.json",
+      "station_reference_count": 912,
+      "previous_comparison_date": "2026-12-20",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261222_min",
+      "label": "22日最低",
+      "element": "min",
+      "target_date": "2026-12-22",
+      "target_time": "2026-12-22",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261222_min_station_values.json",
+      "station_reference_count": 906,
+      "previous_comparison_date": "2026-12-21",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261222_max",
+      "label": "22日最高",
+      "element": "max",
+      "target_date": "2026-12-22",
+      "target_time": "2026-12-22",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261222_max_station_values.json",
+      "station_reference_count": 905,
+      "previous_comparison_date": "2026-12-21",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261223_min",
+      "label": "23日最低",
+      "element": "min",
+      "target_date": "2026-12-23",
+      "target_time": "2026-12-23",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261223_min_station_values.json",
+      "station_reference_count": 909,
+      "previous_comparison_date": "2026-12-22",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261223_max",
+      "label": "23日最高",
+      "element": "max",
+      "target_date": "2026-12-23",
+      "target_time": "2026-12-23",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261223_max_station_values.json",
+      "station_reference_count": 909,
+      "previous_comparison_date": "2026-12-22",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261224_min",
+      "label": "24日最低",
+      "element": "min",
+      "target_date": "2026-12-24",
+      "target_time": "2026-12-24",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261224_min_station_values.json",
+      "station_reference_count": 910,
+      "previous_comparison_date": "2026-12-23",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261224_max",
+      "label": "24日最高",
+      "element": "max",
+      "target_date": "2026-12-24",
+      "target_time": "2026-12-24",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261224_max_station_values.json",
+      "station_reference_count": 910,
+      "previous_comparison_date": "2026-12-23",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261225_min",
+      "label": "25日最低",
+      "element": "min",
+      "target_date": "2026-12-25",
+      "target_time": "2026-12-25",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261225_min_station_values.json",
+      "station_reference_count": 914,
+      "previous_comparison_date": "2026-12-24",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261225_max",
+      "label": "25日最高",
+      "element": "max",
+      "target_date": "2026-12-25",
+      "target_time": "2026-12-25",
+      "status": "available",
+      "source": "daily",
+      "station_reference": "observed_20261225_max_station_values.json",
+      "station_reference_count": 914,
+      "previous_comparison_date": "2026-12-24",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "jma_mdrr_previous_difference"
+    },
+    {
+      "id": "20261226_min",
+      "label": "26日最低",
+      "element": "min",
+      "target_date": "2026-12-26",
+      "target_time": "2026-12-26T23:20:00+09:00",
+      "status": "available",
+      "source": "realtime",
+      "station_reference": "observed_20261226_min_station_values.json",
+      "station_reference_count": 915,
+      "previous_comparison_date": "2026-12-25",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "difference_of_observed_grids"
+    },
+    {
+      "id": "20261226_max",
+      "label": "26日最高",
+      "element": "max",
+      "target_date": "2026-12-26",
+      "target_time": "2026-12-26T23:20:00+09:00",
+      "status": "available",
+      "source": "realtime",
+      "station_reference": "observed_20261226_max_station_values.json",
+      "station_reference_count": 915,
+      "previous_comparison_date": "2026-12-25",
+      "previous_comparison_source": "observed_daily",
+      "previous_comparison_method": "difference_of_observed_grids"
+    }
+  ],
+  "station_count": 915,
+  "realtime_timeseries_station_count": 915,
+  "daily_distribution_station_count": 915,
+  "grid_count": 31296,
+  "quality_policy": "Raw station feed retains JMA quality codes; 10-minute interpolation and extrema use quality code 0 only. Ranking corrections use JMA MDRR's published daily maximum/minimum and occurrence minute while retaining provisional markers. Other MDRR grid values marked ] or ) remain excluded.",
+  "daily_refresh_date": "2026-12-26"
+}
