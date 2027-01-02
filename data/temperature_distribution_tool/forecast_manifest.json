@@ -1,0 +1,569 @@
+{
+  "generated_at": "2027-01-02T17:11:43+09:00",
+  "source": "JMA天気分布予報 targetTimes.json / *_temp_point / wm / r3 / s3 GeoJSON / VPFD地域時系列予報",
+  "service_date": "2027-01-02",
+  "daily_rollover_hour_jst": 6,
+  "today_max_cutoff_hour_jst": 14,
+  "slots": [
+    {
+      "id": "today_min",
+      "label": "2日最低",
+      "element": "min",
+      "target_date": "2027-01-02",
+      "status": "unavailable",
+      "message": "予測対象時刻を過ぎているため、実況の最低気温を参照ください。"
+    },
+    {
+      "id": "today_max",
+      "label": "2日最高",
+      "element": "max",
+      "target_date": "2027-01-02",
+      "status": "unavailable",
+      "message": "予測対象時刻を過ぎているため、実況の最高気温を参照ください。"
+    },
+    {
+      "id": "tomorrow_min",
+      "label": "3日最低",
+      "element": "min",
+      "target_date": "2027-01-03",
+      "basetime": "20270102080000",
+      "validtime": "20270103000000",
+      "status": "available",
+      "message": "",
+      "previous_comparison_source": "observed_realtime",
+      "previous_comparison_fallback_reason": "today_min:file_missing;tomorrow_min:target_date_or_value_mismatch",
+      "previous_comparison_date": "2027-01-02"
+    },
+    {
+      "id": "tomorrow_max",
+      "label": "3日最高",
+      "element": "max",
+      "target_date": "2027-01-03",
+      "basetime": "20270102080000",
+      "validtime": "20270103090000",
+      "status": "available",
+      "message": "",
+      "previous_comparison_source": "observed_realtime",
+      "previous_comparison_fallback_reason": "not_requested",
+      "previous_comparison_date": "2027-01-02"
+    }
+  ],
+  "vpfd": {
+    "index": "vpfd_index.json",
+    "cached_class10_count": 142
+  },
+  "layers": {
+    "daily": {
+      "label": "日最低/最高",
+      "data_type": "temperature",
+      "slots": [
+        {
+          "id": "today_min",
+          "label": "2日最低",
+          "element": "min",
+          "target_date": "2027-01-02",
+          "status": "unavailable",
+          "message": "予測対象時刻を過ぎているため、実況の最低気温を参照ください。"
+        },
+        {
+          "id": "today_max",
+          "label": "2日最高",
+          "element": "max",
+          "target_date": "2027-01-02",
+          "status": "unavailable",
+          "message": "予測対象時刻を過ぎているため、実況の最高気温を参照ください。"
+        },
+        {
+          "id": "tomorrow_min",
+          "label": "3日最低",
+          "element": "min",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103000000",
+          "status": "available",
+          "message": "",
+          "previous_comparison_source": "observed_realtime",
+          "previous_comparison_fallback_reason": "today_min:file_missing;tomorrow_min:target_date_or_value_mismatch",
+          "previous_comparison_date": "2027-01-02"
+        },
+        {
+          "id": "tomorrow_max",
+          "label": "3日最高",
+          "element": "max",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103090000",
+          "status": "available",
+          "message": "",
+          "previous_comparison_source": "observed_realtime",
+          "previous_comparison_fallback_reason": "not_requested",
+          "previous_comparison_date": "2027-01-02"
+        }
+      ]
+    },
+    "temp3h": {
+      "label": "3時間気温",
+      "data_type": "temperature",
+      "slots": [
+        {
+          "id": "temp3h_20270102090000",
+          "label": "2日18時",
+          "element": "temp",
+          "target_date": "2027-01-02",
+          "basetime": "20270102080000",
+          "validtime": "20270102090000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270102120000",
+          "label": "2日21時",
+          "element": "temp",
+          "target_date": "2027-01-02",
+          "basetime": "20270102080000",
+          "validtime": "20270102120000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270102150000",
+          "label": "3日00時",
+          "element": "temp",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102150000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270102180000",
+          "label": "3日03時",
+          "element": "temp",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102180000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270102210000",
+          "label": "3日06時",
+          "element": "temp",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102210000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270103000000",
+          "label": "3日09時",
+          "element": "temp",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103000000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270103030000",
+          "label": "3日12時",
+          "element": "temp",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103030000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270103060000",
+          "label": "3日15時",
+          "element": "temp",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103060000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270103090000",
+          "label": "3日18時",
+          "element": "temp",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103090000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270103120000",
+          "label": "3日21時",
+          "element": "temp",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103120000",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "temp3h_20270103150000",
+          "label": "4日00時",
+          "element": "temp",
+          "target_date": "2027-01-04",
+          "basetime": "20270102080000",
+          "validtime": "20270103150000",
+          "status": "available",
+          "message": ""
+        }
+      ]
+    },
+    "weather3h": {
+      "label": "3時間天気",
+      "data_type": "weather",
+      "slots": [
+        {
+          "id": "weather3h_20270102120000",
+          "label": "2日21時",
+          "element": "weather",
+          "target_date": "2027-01-02",
+          "basetime": "20270102080000",
+          "validtime": "20270102120000",
+          "interval_label": "1月2日18時〜21時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270102150000",
+          "label": "3日00時",
+          "element": "weather",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102150000",
+          "interval_label": "1月2日21時〜3日00時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270102180000",
+          "label": "3日03時",
+          "element": "weather",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102180000",
+          "interval_label": "1月3日00時〜03時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270102210000",
+          "label": "3日06時",
+          "element": "weather",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102210000",
+          "interval_label": "1月3日03時〜06時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270103000000",
+          "label": "3日09時",
+          "element": "weather",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103000000",
+          "interval_label": "1月3日06時〜09時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270103030000",
+          "label": "3日12時",
+          "element": "weather",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103030000",
+          "interval_label": "1月3日09時〜12時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270103060000",
+          "label": "3日15時",
+          "element": "weather",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103060000",
+          "interval_label": "1月3日12時〜15時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270103090000",
+          "label": "3日18時",
+          "element": "weather",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103090000",
+          "interval_label": "1月3日15時〜18時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270103120000",
+          "label": "3日21時",
+          "element": "weather",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103120000",
+          "interval_label": "1月3日18時〜21時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "weather3h_20270103150000",
+          "label": "4日00時",
+          "element": "weather",
+          "target_date": "2027-01-04",
+          "basetime": "20270102080000",
+          "validtime": "20270103150000",
+          "interval_label": "1月3日21時〜4日00時",
+          "status": "available",
+          "message": ""
+        }
+      ]
+    },
+    "precip3h": {
+      "label": "3時間降水量",
+      "data_type": "precipitation",
+      "slots": [
+        {
+          "id": "precip3h_20270102120000",
+          "label": "2日21時",
+          "element": "precip3h",
+          "target_date": "2027-01-02",
+          "basetime": "20270102080000",
+          "validtime": "20270102120000",
+          "interval_label": "1月2日18時〜21時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270102150000",
+          "label": "3日00時",
+          "element": "precip3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102150000",
+          "interval_label": "1月2日21時〜3日00時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270102180000",
+          "label": "3日03時",
+          "element": "precip3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102180000",
+          "interval_label": "1月3日00時〜03時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270102210000",
+          "label": "3日06時",
+          "element": "precip3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102210000",
+          "interval_label": "1月3日03時〜06時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270103000000",
+          "label": "3日09時",
+          "element": "precip3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103000000",
+          "interval_label": "1月3日06時〜09時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270103030000",
+          "label": "3日12時",
+          "element": "precip3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103030000",
+          "interval_label": "1月3日09時〜12時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270103060000",
+          "label": "3日15時",
+          "element": "precip3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103060000",
+          "interval_label": "1月3日12時〜15時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270103090000",
+          "label": "3日18時",
+          "element": "precip3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103090000",
+          "interval_label": "1月3日15時〜18時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270103120000",
+          "label": "3日21時",
+          "element": "precip3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103120000",
+          "interval_label": "1月3日18時〜21時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "precip3h_20270103150000",
+          "label": "4日00時",
+          "element": "precip3h",
+          "target_date": "2027-01-04",
+          "basetime": "20270102080000",
+          "validtime": "20270103150000",
+          "interval_label": "1月3日21時〜4日00時",
+          "status": "available",
+          "message": ""
+        }
+      ]
+    },
+    "snow3h": {
+      "label": "3時間降雪量",
+      "data_type": "snowfall",
+      "slots": [
+        {
+          "id": "snow3h_20270102120000",
+          "label": "2日21時",
+          "element": "snow3h",
+          "target_date": "2027-01-02",
+          "basetime": "20270102080000",
+          "validtime": "20270102120000",
+          "interval_label": "1月2日18時〜21時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270102150000",
+          "label": "3日00時",
+          "element": "snow3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102150000",
+          "interval_label": "1月2日21時〜3日00時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270102180000",
+          "label": "3日03時",
+          "element": "snow3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102180000",
+          "interval_label": "1月3日00時〜03時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270102210000",
+          "label": "3日06時",
+          "element": "snow3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270102210000",
+          "interval_label": "1月3日03時〜06時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270103000000",
+          "label": "3日09時",
+          "element": "snow3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103000000",
+          "interval_label": "1月3日06時〜09時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270103030000",
+          "label": "3日12時",
+          "element": "snow3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103030000",
+          "interval_label": "1月3日09時〜12時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270103060000",
+          "label": "3日15時",
+          "element": "snow3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103060000",
+          "interval_label": "1月3日12時〜15時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270103090000",
+          "label": "3日18時",
+          "element": "snow3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103090000",
+          "interval_label": "1月3日15時〜18時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270103120000",
+          "label": "3日21時",
+          "element": "snow3h",
+          "target_date": "2027-01-03",
+          "basetime": "20270102080000",
+          "validtime": "20270103120000",
+          "interval_label": "1月3日18時〜21時",
+          "status": "available",
+          "message": ""
+        },
+        {
+          "id": "snow3h_20270103150000",
+          "label": "4日00時",
+          "element": "snow3h",
+          "target_date": "2027-01-04",
+          "basetime": "20270102080000",
+          "validtime": "20270103150000",
+          "interval_label": "1月3日21時〜4日00時",
+          "status": "available",
+          "message": ""
+        }
+      ]
+    }
+  }
+}
